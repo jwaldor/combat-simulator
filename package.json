@@ -1,0 +1,20 @@
+{
+  "name": "total-combat-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-powered 2D combat simulator with LLM-generated characters and real-time AI combat decisions",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
