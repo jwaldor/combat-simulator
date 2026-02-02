@@ -39,8 +39,8 @@ An AI-powered 2D combat simulator where users enter character names to generate 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/total-combat-simulator.git
-cd total-combat-simulator
+git clone https://github.com/jwaldor/combat-simulator.git
+cd combat-simulator
 ```
 
 2. Install dependencies:
